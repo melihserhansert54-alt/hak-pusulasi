@@ -1,0 +1,496 @@
+{
+  "categories": [
+    {
+      "id": "hakaret",
+      "title": "Hakaret ve aşağılanma",
+      "keywords": [
+        "hakaret",
+        "kufur",
+        "asagil",
+        "alay",
+        "aptal",
+        "salak",
+        "dalga",
+        "rezil"
+      ],
+      "description": "TCK 125, onur, şeref ve saygınlığa yönelik hakaret fiillerini düzenler. Her kaba sözün hukuki değerlendirmesi koşullara bağlıdır.",
+      "sources": [
+        {
+          "label": "TCK · Madde 125",
+          "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5237.pdf"
+        }
+      ]
+    },
+    {
+      "id": "tehdit",
+      "title": "Tehdit",
+      "keywords": [
+        "tehdit",
+        "dovmek",
+        "oldurmek",
+        "zarar verecek",
+        "seni bulacagim",
+        "korkut",
+        "seni dover"
+      ],
+      "description": "TCK 106, kişinin kendisine veya yakınına yönelik belirli zararların bildirildiği tehdit fiillerini düzenler.",
+      "sources": [
+        {
+          "label": "TCK · Madde 106",
+          "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5237.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ozel",
+      "title": "Özel hayatın gizliliği",
+      "keywords": [
+        "ozel hayat",
+        "mahrem",
+        "izinsiz fotograf",
+        "fotograf",
+        "gorunt",
+        "videom",
+        "ozel mesaj",
+        "ses kayd",
+        "izinsiz cek"
+      ],
+      "description": "TCK 134, özel hayatın gizliliğinin ihlalini düzenler. Görüntü veya sesin kaydedilmesi ve açıklanması farklı koşullarda değerlendirilebilir.",
+      "sources": [
+        {
+          "label": "TCK · Madde 134",
+          "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5237.pdf"
+        }
+      ]
+    },
+    {
+      "id": "veri",
+      "title": "Kişisel veriler",
+      "keywords": [
+        "kisisel veri",
+        "telefon numara",
+        "adresim",
+        "adresimi",
+        "kimlik",
+        "bilgilerimi",
+        "numarami",
+        "verilerimi",
+        "sifre",
+        "dox"
+      ],
+      "description": "TCK 136, kişisel verilerin hukuka aykırı olarak verilmesi, yayılması veya ele geçirilmesini düzenler. KVKK 11 ilgili kişinin veri işleme konusundaki haklarını açıklar.",
+      "sources": [
+        {
+          "label": "TCK · Madde 136",
+          "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5237.pdf"
+        },
+        {
+          "label": "KVKK · İlgili kişinin hakları",
+          "url": "https://www.kvkk.gov.tr/Icerik/2036/Ilgili-Kisinin-Haklari"
+        }
+      ]
+    },
+    {
+      "id": "israr",
+      "title": "Israrlı iletişim",
+      "keywords": [
+        "surekli mesaj",
+        "durmadan mesaj",
+        "rahatsiz ed",
+        "spam",
+        "gece ar",
+        "israr",
+        "pesimi",
+        "saniye mesaj"
+      ],
+      "description": "TCK 123, sırf huzur ve sükûnu bozma amacıyla yapılan belirli ısrarlı davranışları düzenler. TCK 123/A ısrarlı takibe ilişkin hükümler içerir.",
+      "sources": [
+        {
+          "label": "TCK · Madde 123 ve 123/A",
+          "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5237.pdf"
+        }
+      ]
+    },
+    {
+      "id": "santaj",
+      "title": "Şantaj",
+      "keywords": [
+        "santaj",
+        "paylasmakla tehdit",
+        "para istiyor",
+        "yapmazsan",
+        "yaymakla",
+        "silerim ama"
+      ],
+      "description": "TCK 107 şantajı düzenler. Bir bilgiyi açıklama tehdidiyle bir yarar sağlamaya çalışma gibi durumların değerlendirilmesi olayın koşullarına bağlıdır.",
+      "sources": [
+        {
+          "label": "TCK · Madde 107",
+          "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5237.pdf"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "s1",
+      "title": "İzinsiz fotoğraf paylaşımı",
+      "text": "Bir arkadaşın, okul gezisinde çekilen fotoğrafını senden izin almadan herkese açık bir hesapta paylaştı.",
+      "categoryId": "ozel",
+      "options": [
+        {
+          "label": "İçeriği başka gruplara göndermek",
+          "feedback": "İçeriği yaymak kişinin mahremiyetini daha fazla etkileyebilir ve çatışmayı büyütebilir."
+        },
+        {
+          "label": "Güvendiğin bir yetişkinden destek istemek",
+          "feedback": "Bir yetişkin platforma bildirim ve güvenli destek yollarını değerlendirmene yardımcı olabilir. Özel içeriği yeniden paylaşmamaya dikkat et."
+        },
+        {
+          "label": "Hiç kimseyle konuşmadan beklemek",
+          "feedback": "Beklemek bazen sakinleşmene yardımcı olabilir. Paylaşım devam ederse destek almak yükünü hafifletebilir."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Sınıf grubunda alay",
+      "text": "Sınıf grubunda yazdığın bir mesaja aşağılayıcı yorumlar geldi.",
+      "categoryId": "hakaret",
+      "options": [
+        {
+          "label": "Aynı şekilde karşılık vermek",
+          "feedback": "Karşılıklı aşağılayıcı sözler çatışmayı büyütebilir. Çevrim içi ifadeler de koşullara göre hukuken değerlendirilebilir."
+        },
+        {
+          "label": "Güvendiğin bir yetişkinle konuşmak",
+          "feedback": "Bir öğretmen veya rehberlik servisi yaşadığın baskıyla baş etmene destek olabilir. İlgili mesajları güvenliyse saklayabilirsin."
+        },
+        {
+          "label": "Bir süre sohbetten uzaklaşmak",
+          "feedback": "Sohbete ara vermek gerginliği azaltabilir. Durum sürerse tek başına kalmadan destek istemek yararlı olabilir."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Oyun sohbetinde tehdit",
+      "text": "Çevrim içi oyunda tanımadığın biri sana zarar vereceğini yazdı.",
+      "categoryId": "tehdit",
+      "options": [
+        {
+          "label": "Seni tehdit eden kişiye öfkeyle cevap vermek",
+          "feedback": "Öfkeli yanıtlar gerginliği artırabilir. Önceliğin güvenliğin olmalı."
+        },
+        {
+          "label": "Bir yetişkine haber verip destek istemek",
+          "feedback": "Güvendiğin bir yetişkin güvenliğini planlamana yardımcı olabilir. Yakın tehlikede 112 aranabilir."
+        },
+        {
+          "label": "Mesajı kapatıp tek başına beklemek",
+          "feedback": "Mesajı kapatmak kısa süreli rahatlama sağlayabilir. Tehdit sürüyorsa güvendiğin birine haber vermek önemlidir."
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Telefon numaran yayıldı",
+      "text": "Telefon numaran okul dışındaki kişilerin de bulunduğu bir gruba gönderildi.",
+      "categoryId": "veri",
+      "options": [
+        {
+          "label": "Karşı tarafın bilgilerini yayımlamak",
+          "feedback": "Başkasının bilgilerini yaymak mahremiyet sorunlarını büyütebilir ve hukuki sonuçlar doğurabilir."
+        },
+        {
+          "label": "Güvendiğin bir yetişkinle platforma bildirmek",
+          "feedback": "Bildirim seçeneklerini incelemek ve güvenli destek almak yayılmayı sınırlamaya yardımcı olabilir."
+        },
+        {
+          "label": "Paylaşımı görmezden gelmek",
+          "feedback": "Bir süre uzaklaşmak rahatlatabilir. Bilgiler yayılmaya devam ediyorsa destek istemek yararlı olabilir."
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "Gece gelen mesajlar",
+      "text": "Bir kişi istemediğini söylemene rağmen geceleri durmadan mesaj gönderiyor.",
+      "categoryId": "israr",
+      "options": [
+        {
+          "label": "Her mesaja tartışarak cevap vermek",
+          "feedback": "Uzayan tartışma stresini artırabilir. İstemediğin iletişimde sınırlarını korumak önemlidir."
+        },
+        {
+          "label": "Engelleme seçeneklerini inceleyip destek istemek",
+          "feedback": "Engelleme ve bildirim seçenekleri yardımcı olabilir. Güvendiğin bir yetişkinle konuşmak da destek sağlayabilir."
+        },
+        {
+          "label": "Mesajları sessize alıp beklemek",
+          "feedback": "Sessize almak kısa süreli rahatlama sağlayabilir. Israr sürerse bir yetişkinden destek almak yararlı olabilir."
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "Fotoğrafla baskı",
+      "text": "Biri özel fotoğrafını paylaşmamak için senden para istiyor.",
+      "categoryId": "santaj",
+      "options": [
+        {
+          "label": "Baskı yapan kişiye öfkeyle karşılık vermek",
+          "feedback": "Tartışma baskıyı artırabilir. Güvenliğini gözeterek destek istemek önemlidir."
+        },
+        {
+          "label": "Güvendiğin bir yetişkine hemen haber vermek",
+          "feedback": "Bir yetişkinle konuşmak baskıyla tek başına baş etmene gerek kalmamasını sağlayabilir. Özel görüntüleri yeniden gönderme."
+        },
+        {
+          "label": "Her şeyi tek başına çözmeye çalışmak",
+          "feedback": "Bu tür baskı stresli olabilir. Güvendiğin birinden destek almak ve platformun bildirim yollarını incelemek yardımcı olabilir."
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "Takma hesapla hakaret",
+      "text": "Bir takma hesaptan sana yönelik küçük düşürücü paylaşımlar yapılıyor.",
+      "categoryId": "hakaret",
+      "options": [
+        {
+          "label": "Aynı şekilde karşılık vermek",
+          "feedback": "Karşılıklı aşağılayıcı sözler çatışmayı büyütebilir. Çevrim içi ifadeler de koşullara göre hukuken değerlendirilebilir."
+        },
+        {
+          "label": "Güvendiğin bir yetişkinle konuşmak",
+          "feedback": "Bir öğretmen veya rehberlik servisi yaşadığın baskıyla baş etmene destek olabilir. İlgili mesajları güvenliyse saklayabilirsin."
+        },
+        {
+          "label": "Bir süre sohbetten uzaklaşmak",
+          "feedback": "Sohbete ara vermek gerginliği azaltabilir. Durum sürerse tek başına kalmadan destek istemek yararlı olabilir."
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "Adres bilgisi",
+      "text": "Bir paylaşımda ev adresinin yazıldığını fark ettin.",
+      "categoryId": "veri",
+      "options": [
+        {
+          "label": "Karşı tarafın bilgilerini yayımlamak",
+          "feedback": "Başkasının bilgilerini yaymak mahremiyet sorunlarını büyütebilir ve hukuki sonuçlar doğurabilir."
+        },
+        {
+          "label": "Güvendiğin bir yetişkinle platforma bildirmek",
+          "feedback": "Bildirim seçeneklerini incelemek ve güvenli destek almak yayılmayı sınırlamaya yardımcı olabilir."
+        },
+        {
+          "label": "Paylaşımı görmezden gelmek",
+          "feedback": "Bir süre uzaklaşmak rahatlatabilir. Bilgiler yayılmaya devam ediyorsa destek istemek yararlı olabilir."
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "title": "Özel konuşma kaydı",
+      "text": "Özel bir konuşmanın ses kaydı iznin olmadan paylaşılmış olabilir.",
+      "categoryId": "ozel",
+      "options": [
+        {
+          "label": "İçeriği başka gruplara göndermek",
+          "feedback": "İçeriği yaymak kişinin mahremiyetini daha fazla etkileyebilir ve çatışmayı büyütebilir."
+        },
+        {
+          "label": "Güvendiğin bir yetişkinden destek istemek",
+          "feedback": "Bir yetişkin platforma bildirim ve güvenli destek yollarını değerlendirmene yardımcı olabilir. Özel içeriği yeniden paylaşmamaya dikkat et."
+        },
+        {
+          "label": "Hiç kimseyle konuşmadan beklemek",
+          "feedback": "Beklemek bazen sakinleşmene yardımcı olabilir. Paylaşım devam ederse destek almak yükünü hafifletebilir."
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "Mesajla korkutma",
+      "text": "Bir öğrenci sana mesajla zarar vereceğini söylüyor.",
+      "categoryId": "tehdit",
+      "options": [
+        {
+          "label": "Seni tehdit eden kişiye öfkeyle cevap vermek",
+          "feedback": "Öfkeli yanıtlar gerginliği artırabilir. Önceliğin güvenliğin olmalı."
+        },
+        {
+          "label": "Bir yetişkine haber verip destek istemek",
+          "feedback": "Güvendiğin bir yetişkin güvenliğini planlamana yardımcı olabilir. Yakın tehlikede 112 aranabilir."
+        },
+        {
+          "label": "Mesajı kapatıp tek başına beklemek",
+          "feedback": "Mesajı kapatmak kısa süreli rahatlama sağlayabilir. Tehdit sürüyorsa güvendiğin birine haber vermek önemlidir."
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "title": "Hesap bilgileri",
+      "text": "Hesabına ait kişisel bilgilerin başka kişilere gönderildiğini öğrendin.",
+      "categoryId": "veri",
+      "options": [
+        {
+          "label": "Karşı tarafın bilgilerini yayımlamak",
+          "feedback": "Başkasının bilgilerini yaymak mahremiyet sorunlarını büyütebilir ve hukuki sonuçlar doğurabilir."
+        },
+        {
+          "label": "Güvendiğin bir yetişkinle platforma bildirmek",
+          "feedback": "Bildirim seçeneklerini incelemek ve güvenli destek almak yayılmayı sınırlamaya yardımcı olabilir."
+        },
+        {
+          "label": "Paylaşımı görmezden gelmek",
+          "feedback": "Bir süre uzaklaşmak rahatlatabilir. Bilgiler yayılmaya devam ediyorsa destek istemek yararlı olabilir."
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "title": "İstenmeyen mesajlar",
+      "text": "Engellediğin biri yeni hesaplardan sürekli mesaj gönderiyor.",
+      "categoryId": "israr",
+      "options": [
+        {
+          "label": "Her mesaja tartışarak cevap vermek",
+          "feedback": "Uzayan tartışma stresini artırabilir. İstemediğin iletişimde sınırlarını korumak önemlidir."
+        },
+        {
+          "label": "Engelleme seçeneklerini inceleyip destek istemek",
+          "feedback": "Engelleme ve bildirim seçenekleri yardımcı olabilir. Güvendiğin bir yetişkinle konuşmak da destek sağlayabilir."
+        },
+        {
+          "label": "Mesajları sessize alıp beklemek",
+          "feedback": "Sessize almak kısa süreli rahatlama sağlayabilir. Israr sürerse bir yetişkinden destek almak yararlı olabilir."
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "title": "Görüntüyü yayımlama tehdidi",
+      "text": "Birisi istediğini yapmazsan özel görüntünü yayımlayacağını söylüyor.",
+      "categoryId": "santaj",
+      "options": [
+        {
+          "label": "Baskı yapan kişiye öfkeyle karşılık vermek",
+          "feedback": "Tartışma baskıyı artırabilir. Güvenliğini gözeterek destek istemek önemlidir."
+        },
+        {
+          "label": "Güvendiğin bir yetişkine hemen haber vermek",
+          "feedback": "Bir yetişkinle konuşmak baskıyla tek başına baş etmene gerek kalmamasını sağlayabilir. Özel görüntüleri yeniden gönderme."
+        },
+        {
+          "label": "Her şeyi tek başına çözmeye çalışmak",
+          "feedback": "Bu tür baskı stresli olabilir. Güvendiğin birinden destek almak ve platformun bildirim yollarını incelemek yardımcı olabilir."
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "title": "Yorumlarda aşağılama",
+      "text": "Bir videonun altında sana yönelik hakaret içeren yorumlar var.",
+      "categoryId": "hakaret",
+      "options": [
+        {
+          "label": "Aynı şekilde karşılık vermek",
+          "feedback": "Karşılıklı aşağılayıcı sözler çatışmayı büyütebilir. Çevrim içi ifadeler de koşullara göre hukuken değerlendirilebilir."
+        },
+        {
+          "label": "Güvendiğin bir yetişkinle konuşmak",
+          "feedback": "Bir öğretmen veya rehberlik servisi yaşadığın baskıyla baş etmene destek olabilir. İlgili mesajları güvenliyse saklayabilirsin."
+        },
+        {
+          "label": "Bir süre sohbetten uzaklaşmak",
+          "feedback": "Sohbete ara vermek gerginliği azaltabilir. Durum sürerse tek başına kalmadan destek istemek yararlı olabilir."
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "title": "Özel mesajların ekran görüntüsü",
+      "text": "Özel mesajlarının ekran görüntüsü iznin olmadan paylaşılmış.",
+      "categoryId": "ozel",
+      "options": [
+        {
+          "label": "İçeriği başka gruplara göndermek",
+          "feedback": "İçeriği yaymak kişinin mahremiyetini daha fazla etkileyebilir ve çatışmayı büyütebilir."
+        },
+        {
+          "label": "Güvendiğin bir yetişkinden destek istemek",
+          "feedback": "Bir yetişkin platforma bildirim ve güvenli destek yollarını değerlendirmene yardımcı olabilir. Özel içeriği yeniden paylaşmamaya dikkat et."
+        },
+        {
+          "label": "Hiç kimseyle konuşmadan beklemek",
+          "feedback": "Beklemek bazen sakinleşmene yardımcı olabilir. Paylaşım devam ederse destek almak yükünü hafifletebilir."
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "title": "Oyun grubunda baskı",
+      "text": "Bir grup üyesi seni korkutmak için zarar vereceğini yazıyor.",
+      "categoryId": "tehdit",
+      "options": [
+        {
+          "label": "Seni tehdit eden kişiye öfkeyle cevap vermek",
+          "feedback": "Öfkeli yanıtlar gerginliği artırabilir. Önceliğin güvenliğin olmalı."
+        },
+        {
+          "label": "Bir yetişkine haber verip destek istemek",
+          "feedback": "Güvendiğin bir yetişkin güvenliğini planlamana yardımcı olabilir. Yakın tehlikede 112 aranabilir."
+        },
+        {
+          "label": "Mesajı kapatıp tek başına beklemek",
+          "feedback": "Mesajı kapatmak kısa süreli rahatlama sağlayabilir. Tehdit sürüyorsa güvendiğin birine haber vermek önemlidir."
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "title": "Kimlik bilgisi paylaşımı",
+      "text": "Kimlik bilgilerinin bir gruba gönderildiğini fark ettin.",
+      "categoryId": "veri",
+      "options": [
+        {
+          "label": "Karşı tarafın bilgilerini yayımlamak",
+          "feedback": "Başkasının bilgilerini yaymak mahremiyet sorunlarını büyütebilir ve hukuki sonuçlar doğurabilir."
+        },
+        {
+          "label": "Güvendiğin bir yetişkinle platforma bildirmek",
+          "feedback": "Bildirim seçeneklerini incelemek ve güvenli destek almak yayılmayı sınırlamaya yardımcı olabilir."
+        },
+        {
+          "label": "Paylaşımı görmezden gelmek",
+          "feedback": "Bir süre uzaklaşmak rahatlatabilir. Bilgiler yayılmaya devam ediyorsa destek istemek yararlı olabilir."
+        }
+      ]
+    },
+    {
+      "id": "s18",
+      "title": "Tekrarlanan iletişim",
+      "text": "Durmasını istediğin halde farklı kanallardan sürekli mesaj alıyorsun.",
+      "categoryId": "israr",
+      "options": [
+        {
+          "label": "Her mesaja tartışarak cevap vermek",
+          "feedback": "Uzayan tartışma stresini artırabilir. İstemediğin iletişimde sınırlarını korumak önemlidir."
+        },
+        {
+          "label": "Engelleme seçeneklerini inceleyip destek istemek",
+          "feedback": "Engelleme ve bildirim seçenekleri yardımcı olabilir. Güvendiğin bir yetişkinle konuşmak da destek sağlayabilir."
+        },
+        {
+          "label": "Mesajları sessize alıp beklemek",
+          "feedback": "Sessize almak kısa süreli rahatlama sağlayabilir. Israr sürerse bir yetişkinden destek almak yararlı olabilir."
+        }
+      ]
+    }
+  ]
+}

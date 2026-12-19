@@ -1,0 +1,13 @@
+{
+  "name": "hak-pusulasi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dijital haklar eğitim uygulaması",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
